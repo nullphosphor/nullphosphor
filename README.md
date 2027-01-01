@@ -1,7 +1,3 @@
-# Danya Makarov
-
-Go developer. Building tools I use.
-
 ## Projects
 
 - [maxibot](https://github.com/nullphosphor/maxibot) — Go framework for building and testing MAX Messenger bots.
